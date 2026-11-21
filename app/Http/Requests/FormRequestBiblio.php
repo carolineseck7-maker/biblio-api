@@ -41,7 +41,6 @@ class FormRequestBiblio extends FormRequest
             'auteur_id' => ['required', 'exists:auteurs,id'],
             'annee_publication' => ['required', 'integer', 'min:1000', 'max:9999'],
             'nombre_exemplaires' => ['required', 'integer', 'min:1'],
-            'est_disponible' => ['required', 'boolean'],
         ];
     }
 
